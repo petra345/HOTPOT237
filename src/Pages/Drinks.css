@@ -1,0 +1,297 @@
+.drinks-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 30px;
+    padding: 30px;
+}
+
+.drinks h1{
+    font-size: 50px;
+    color: orange;
+    margin-top: 50px;
+    place-self: center;
+}
+
+.drink2{
+    margin-top: 20px;
+}
+
+.drinks2 .export{
+    border: 1px solid white;
+    padding: 20px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+}
+
+.drinks2 .export:hover{
+    transform: translateY(-10px);
+}
+
+.drinks2 .export button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.drinks2 .export img{
+    border-radius: 20px;
+    
+}
+
+.drinks2 .export p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}
+
+.drinks2 .booster{
+    border: 1px solid white;
+    padding: 20px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+
+.drinks2 .booster:hover{
+    transform: translateY(-10px);
+}
+
+.drinks2 .booster button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.drinks2 .booster img{
+    border-radius: 20px;
+    width: 100%;
+    height: 200px;
+    
+}
+
+.drinks2 .booster p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}
+
+.drinks2 .castel{
+    border: 1px solid white;
+    padding: 20px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+
+.drinks2 .castel:hover{
+    transform: translateY(-10px);
+}
+
+.drinks2 .castel button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.drinks2 .castel img{
+    border-radius: 20px;
+    width: 100%;
+    height: 200px;
+    
+}
+
+.drinks2 .castel p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}
+
+.drinks2 .kadji{
+    border: 1px solid white;
+    padding: 20px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+}
+
+.drinks2 .kadji:hover{
+    transform: translateY(-10px);
+}
+
+.drinks2 .kadji button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.drinks2 .kadji img{
+    border-radius: 20px;
+    
+}
+
+.drinks2 .kadji p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}
+
+.drinks2 .djino{
+    border: 1px solid white;
+    padding: 20px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+
+.drinks2 .djino:hover{
+    transform: translateY(-10px);
+}
+
+.drinks2 .djino button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.drinks2 .djino img{
+    border-radius: 20px;
+    width: 100%;
+    height: 200px;
+    
+}
+
+.drinks2 .djino p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}
+
+.drinks2 .orangina{
+    border: 1px solid white;
+    padding: 20px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+
+.drinks2 .orangina:hover{
+    transform: translateY(-10px);
+}
+
+.drinks2 .orangina button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.drinks2 .orangina img{
+    border-radius: 20px;
+    width: 100%;
+    height: 200px;
+    
+}
+
+.drinks2 .orangina p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}
+
+.drinks2 .pamplemousse{
+    border: 1px solid white;
+    padding: 20px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+}
+
+.drinks2 .pamplemousse:hover{
+    transform: translateY(-10px);
+}
+
+.drinks2 .pamplemousse button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.drinks2 .pamplemousse img{
+    border-radius: 20px;
+    
+}
+
+.drinks2 .pamplemousse p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}
+
+.drinks2 .ananas{
+    border: 1px solid white;
+    padding: 20px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+
+.drinks2 .ananas:hover{
+    transform: translateY(-10px);
+}
+
+.drinks2 .ananas button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.drinks2 .ananas img{
+    border-radius: 20px;
+    width: 100%;
+    height: 200px;
+    
+}
+
+.drinks2 .ananas p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}

@@ -1,0 +1,290 @@
+.menu-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 30px;
+    padding: 30px;
+}
+
+.menu h1{
+    font-size: 50px;
+    color: orange;
+    margin-top: 50px;
+    place-self: center;
+}
+
+.menu2{
+    margin-top: 20px;
+}
+
+.menu2 .eru1{
+    border: 1px solid white;
+    padding: 20px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+}
+
+.menu2 .eru1:hover{
+    transform: translateY(-10px);
+}
+
+.menu2 .eru1 button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.menu2 .eru1 img{
+    border-radius: 20px;
+    
+}
+
+.menu2 .eru1 p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}
+
+.menu2 .eru2{
+    border: 1px solid white;
+    margin-top: 100px;
+    padding: 20px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+}
+
+.menu2 .eru2:hover{
+    transform: translateY(-3px);
+}
+
+.menu2 .eru2 button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.menu2 .eru2 img{
+    border-radius: 20px;
+}
+
+.menu2 .eru2 p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}
+
+.menu2 .jollof{
+    border: 1px solid white;
+    margin-top: 100px;
+    padding: 20px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+}
+
+.menu2 .jollof:hover{
+    transform: translateY(-10px);
+}
+
+.menu2 .jollof button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.menu2 .jollof img{
+    border-radius: 20px;
+}
+
+.menu2 .jollof p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}
+
+.menu2 .ndole{
+    border: 1px solid white;
+    padding: 20px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+}
+
+.menu2 .ndole:hover{
+    transform: translateY(-10px);
+}
+
+.menu2 .ndole button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.menu2 .ndole img{
+    border-radius: 20px;
+    height: 200px;
+    width: 100%;
+}
+
+.menu2 .ndole p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}
+
+.menu2 .fish{
+    border: 1px solid white;
+    padding: 20px;
+    margin-top: 80px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+}
+
+.menu2 .fish:hover{
+    transform: translateY(-10px);
+}
+
+.menu2 .fish button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.menu2 .fish img{
+    border-radius: 20px;
+    height: 200px;
+    width: 100%;
+}
+
+.menu2 .fish p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}
+
+.menu2 .kati{
+    border: 1px solid white;
+    padding: 20px;
+    margin-top: 100px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+}
+
+.menu2 .kati:hover{
+    transform: translateY(-10px);
+}
+
+.menu2 .kati button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.menu2 .kati img{
+    border-radius: 20px;
+    height: 200px;
+    width: 100%;
+}
+
+.menu2 .kati p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}
+
+.menu2 .achu{
+    border: 1px solid white;
+    padding: 20px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+}
+
+.menu2 .achu:hover{
+    transform: translateY(-10px);
+}
+
+.menu2 .achu button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.menu2 .achu img{
+    border-radius: 20px;
+    height: 200px;
+    width: 100%;
+}
+
+.menu2 .achu p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}
+
+.menu2 .ekwang{
+    border: 1px solid white;
+    padding: 20px;
+    margin-top: 100px;
+    background-color: rgb(70, 69, 69);
+    border: none;
+    box-shadow: 0 2px 6px;
+    border-radius: 10px;
+}
+
+.menu2 .ekwang:hover{
+    transform: translateY(-10px);
+}
+
+.menu2 .ekwang button{
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: orange;
+    border: none;
+}
+
+.menu2 .ekwang img{
+    border-radius: 20px;
+    height: 200px;
+    width: 100%;
+}
+
+.menu2 .ekwang p{
+    place-self: center;
+    font-size: 20px;
+    color: orange;
+    margin-top: 5px;
+}

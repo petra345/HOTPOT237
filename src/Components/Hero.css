@@ -1,0 +1,47 @@
+.hero-txt{
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-between; 
+}
+
+.hero-txt img{
+    width: 500px;
+    margin: 30px;
+    padding: 40px;
+}
+
+.hero1{
+    margin: 20px;
+    padding: 100px;
+}
+
+.hero1 .h1-txt{
+    font-size: 62px;
+    color: orange;
+}
+
+.hero1 .hero-btn{
+    margin-top: 30px;
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: orange;
+    border: none;
+    justify-content: space-around;
+}
+
+
+.hero1 .hero1-btn{
+    margin-top: 30px;
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: orange;
+    border: none;
+    justify-content: space-around;
+}
+
+ .btn{
+    display: flex;
+    gap: 30px;
+}

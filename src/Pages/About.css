@@ -1,0 +1,26 @@
+.about-logo h1{
+    font-size: 50px;
+    color: orange;
+    margin-top: 50px;
+    place-self: center;
+}
+
+.about-content{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 50px;
+    place-self: center;
+}
+
+.about-image img{
+    width: 500px;
+    padding: 50px;
+    border-radius: 30px;
+}
+
+.about-txt p{
+    margin-top: 70px;
+    padding-right: 50px;
+    font-size: 20px;
+}
